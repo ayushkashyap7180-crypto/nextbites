@@ -8,15 +8,11 @@ export default function Error({
   reset: () => void;
 }) {
   return (
-    <main>
+    <main role="alert">
       <h1>Something went wrong!</h1>
+      <p>We encountered an unexpected error. Please try again.</p>
 
-      <p>
-        We encountered an unexpected error.
-        Please try again.
-      </p>
-
-      <button onClick={() => reset()}>
+      <button type="button" onClick={() => reset()}>
         Try Again
       </button>
     </main>

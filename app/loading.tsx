@@ -1,7 +1,7 @@
 export default function Loading() {
   return (
-    <main className="loading">
-      <h2>Loading NextBites...</h2>
+    <main className="loading" role="status" aria-live="polite">
+      <h1>Loading NextBites...</h1>
       <p>Please wait while we prepare your recipes.</p>
     </main>
   );
