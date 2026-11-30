@@ -1,51 +1,129 @@
-/* app/globals.css */
+
+/* Global styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff8f0;
+  color: #29233d;
+}
+
+/* Main content */
 main {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 2rem 1rem;
-  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 25px;
 }
 
+/* Headings */
 h1 {
-  font-size: 2.25rem;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
+  font-size: 42px;
+  color: #e85d3f;
+  margin-bottom: 20px;
 }
 
+h2 {
+  color: #6c3c8c;
+  margin: 25px 0 15px;
+}
+
+/* Navigation */
+nav {
+  background: #ffffff;
+  padding: 20px 35px;
+  border-bottom: 3px solid #ffb36b;
+}
+
+/* Search input */
+input {
+  width: 100%;
+  max-width: 500px;
+  padding: 15px 20px;
+  border: 2px solid #ffad73;
+  border-radius: 30px;
+  font-size: 16px;
+  margin: 20px 0;
+  outline: none;
+}
+
+input:focus {
+  border-color: #e85d3f;
+  box-shadow: 0 0 8px #ffc49c;
+}
+
+/* Recipe grid */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 25px;
 }
 
+/* Recipe cards */
 .card {
-  border: 1px solid #e2e8f0;
+  display: block;
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  text-decoration: none;
+  color: #29233d;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 25px rgba(232,93,63,0.18);
+}
+
+/* Images */
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
   border-radius: 12px;
-  padding: 1.25rem;
-  background: #ffffff;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  margin-bottom: 15px;
 }
 
-.card-art {
-  height: 120px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 3rem;
-  background: linear-gradient(135deg, #ffe4e6, #fef3c7);
-  border-radius: 8px;
-  margin-bottom: 1rem;
+/* Buttons */
+button {
+  background: #e85d3f;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
 }
 
-.card h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: 0.75rem;
+button:hover {
+  background: #c9442c;
 }
 
-.card-meta {
-  display: flex;
-  gap: 0.75rem;
-  font-size: 0.85rem;
-  color: #64748b;
+/* Links */
+a {
+  color: #e85d3f;
+}
+
+/* Not found and loading messages */
+.loading,
+.empty {
+  text-align: center;
+  padding: 50px;
+  color: #6c3c8c;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  main {
+    padding: 15px;
+  }
 }

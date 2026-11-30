@@ -1,6 +1,11 @@
-import { getRecipe } from "../../data/recipes";
-import { notFound } from "next/navigation";
 
+import { notFound } from "next/navigation";
+import { recipes, getRecipe } from "../../data/recipes";
+export function generateStaticParams() {
+  return recipes.map((recipe) => ({
+    id: recipe.id,
+  }));
+}
 export default async function RecipePage({
   params
 }: {
